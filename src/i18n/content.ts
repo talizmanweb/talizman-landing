@@ -15,7 +15,7 @@ export const business = {
   postalCode: '1031',
   city: 'Budapest',
   // SYNTHETIC: placeholder address, replace with the real one.
-  email: 'info@talizmanhetes.hu',
+  email: 'info@talizmanhetes.com',
   mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Budapest%2C+Dinam%C3%B3+utca+7.',
 } as const;
 

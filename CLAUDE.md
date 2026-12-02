@@ -15,7 +15,7 @@ Egyoldalas, kétnyelvű (HU alapértelmezett a `/` alatt, EN a `/en/` alatt) bem
 ## Cserelista
 
 - [ ] Végleges domain (`astro.config.mjs` `site`, `doczidev.json`, `public/robots.txt`, `public/llms.txt`, `public/.well-known/security.txt`). Most: `https://talizman-hetes.pages.dev` placeholder.
-- [ ] **E-mail cím** (foglalás-összeállító, kapcsolat, lábléc, JSON-LD, `security.txt`): most `info@talizmanhetes.hu`, kitalált placeholder → `src/i18n/content.ts` `business.email` + `public/.well-known/security.txt`. Élesítés előtt kötelező, különben a foglalások elvesznek.
+- [ ] **E-mail cím** (foglalás-összeállító, kapcsolat, lábléc, JSON-LD, `security.txt`): most `info@talizmanhetes.com` (a domain .com, a user megerősítette; az `info@` előtag még ellenőrizendő) → `src/i18n/content.ts` `business.email` + `public/.well-known/security.txt`. Élesítés előtt kötelező, különben a foglalások elvesznek.
 - [ ] Telefonszám (az ügyfél később küldi); most sehol nem jelenik meg. Ha megjön: hero/kapcsolat + JSON-LD `telephone`.
 - [ ] **Nyitvatartás**: most kitalált (H–Cs 12–22, P–Szo 12–23, V 12–21) → `content.ts` `hours`. A JSON-LD-be csak a valódi kerüljön (`openingHoursSpecification`).
 - [ ] **Étlap és árak**: a fogások kitalált, klasszikus magyar ízelítő → `content.ts` `menu`. Az árak becslések 2025–26-os budapesti házias éttermi étlapok alapján, a középsávba lőve (levesek 2 490–2 990 Ft, főételek 4 490–5 290 Ft, desszertek 1 890–3 290 Ft). Élesítés előtt az ügyfél valódi étlapjára és áraira cserélendő.
