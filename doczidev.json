@@ -1,6 +1,6 @@
 {
   "name": "Talizmán Hetes",
-  "site": "https://talizman-hetes.pages.dev",
+  "site": "https://talizmanhetes.com",
   "type": "landing",
   "stack": "astro+tailwind",
   "hosting": "cloudflare-pages",

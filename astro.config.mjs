@@ -7,7 +7,7 @@ import sitemap from '@astrojs/sitemap';
 // https://astro.build/config
 export default defineConfig({
   // Placeholder until the final domain is known (see Cserelista in CLAUDE.md).
-  site: 'https://talizman-hetes.pages.dev',
+  site: 'https://talizmanhetes.com',
   trailingSlash: 'always',
   build: { format: 'directory' },
   i18n: {

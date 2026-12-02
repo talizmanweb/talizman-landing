@@ -16,4 +16,4 @@ User-agent: Google-Extended
 User-agent: CCBot
 Disallow: /
 
-Sitemap: https://talizman-hetes.pages.dev/sitemap-index.xml
+Sitemap: https://talizmanhetes.com/sitemap-index.xml

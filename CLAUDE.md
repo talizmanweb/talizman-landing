@@ -14,7 +14,7 @@ Egyoldalas, kétnyelvű (HU alapértelmezett a `/` alatt, EN a `/en/` alatt) bem
 
 ## Cserelista
 
-- [ ] Végleges domain (`astro.config.mjs` `site`, `doczidev.json`, `public/robots.txt`, `public/llms.txt`, `public/.well-known/security.txt`). Most: `https://talizman-hetes.pages.dev` placeholder.
+- [x] Végleges domain: `https://talizmanhetes.com` (`astro.config.mjs` `site`, `doczidev.json`, `public/robots.txt`, `public/llms.txt`, `public/.well-known/security.txt`). A Cloudflare Pages projekthez a custom domaint (és a www → apex átirányítást) még be kell kötni.
 - [ ] **E-mail cím** (foglalás-összeállító, kapcsolat, lábléc, JSON-LD, `security.txt`): most `info@talizmanhetes.com` (a domain .com, a user megerősítette; az `info@` előtag még ellenőrizendő) → `src/i18n/content.ts` `business.email` + `public/.well-known/security.txt`. Élesítés előtt kötelező, különben a foglalások elvesznek.
 - [ ] Telefonszám (az ügyfél később küldi); most sehol nem jelenik meg. Ha megjön: hero/kapcsolat + JSON-LD `telephone`.
 - [ ] **Nyitvatartás**: most kitalált (H–Cs 12–22, P–Szo 12–23, V 12–21) → `content.ts` `hours`. A JSON-LD-be csak a valódi kerüljön (`openingHoursSpecification`).
